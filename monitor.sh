@@ -1,6 +1,8 @@
 #!/bin/bash
 # Log the date & memory usage
 
-echo "Memory Log - $(date)" >> system_log.txt
-free -h | grep Mem >> system_log.txt
-echo "--------------------------------" >> system_log.txt
+LOGFILE="/home/kostapro/Desktop/Lab_4/system_log.txt"
+
+echo "SYSTEM REPORT (Memory) - $(date)" >> $LOGFILE
+free -h | grep Mem >> $LOGFILE
+echo "--------------------------------" >> $LOGFILE
